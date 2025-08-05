@@ -1,0 +1,18 @@
+[package]
+name = "rustfile_sort"
+version = "0.1.0"
+edition = "2024"
+
+[[bin]]
+name = "rustfile_sort"
+path = "src/bin/main.rs"
+
+[dependencies]
+clap = { version = "4.4.8", features = ["derive", "env"] }
+figment = { version = "0.10.10", features = ["toml", "env"] }
+serde = { version = "1.0.193", features = ["derive"] }
+thiserror = { version = "1.0.50" }
+dirs = { version = "5.0.1" }
+
+[dev-dependencies]
+# Left empty for now
